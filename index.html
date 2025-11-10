@@ -7,38 +7,87 @@
     <title>Drag & Drop API</title>
 
     <link rel="stylesheet" href="styles.css" />
+    <script src="header.js" defer></script>
     <script src="drag.js" defer></script>
     <script src="todo.js" defer></script>
   </head>
   <body>
+    <div id="header-container"></div>
     <div class="board">
       <form id="todo-form">
-        <input type="text" placeholder="New TODO..." id="todo-input" />
-        <button type="submit">Add +</button>
+        <!--<input type="text" placeholder="New TODO..." id="todo-input" /> -->
+       <textarea rows="5" cols="60" placeholder="Écris ton message ici..." id="todo-input" ></textarea>
+        <button type="submit">Ajouter le Joueur </button>
       </form>
 
       <div class="lanes">
         <div class="swim-lane" id="todo-lane">
-          <h3 class="heading">TODO</h3>
+          <h3 class="heading">Liste de joueurs</h3>
 
-          <p class="task" draggable="true">Get groceries</p>
+         <!-- <p class="task" draggable="true">Get groceries</p>
           <p class="task" draggable="true">Feed the dogs</p>
-          <p class="task" draggable="true">Mow the lawn</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
         </div>
 
-        <div class="swim-lane">
-          <h3 class="heading">Doing</h3>
+        <div class="swim-lane" style="background-color: rgb(248, 5, 5);">
+          <h3 class="heading">mauvais 5/10 </h3>
 
-          <p class="task" draggable="true">Binge 80 hours of Game of Thrones</p>
+             <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
         </div>
 
-        <div class="swim-lane">
-          <h3 class="heading">Done</h3>
+        <div class="swim-lane" style="background-color: rgb(248, 114, 5);">
+          <h3 class="heading">moyen 6/10</h3>
 
-          <p class="task" draggable="true">
-            Watch video of a man raising a grocery store lobster as a pet
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
           </p>
         </div>
+
+         <div class="swim-lane" style="background-color:rgb(206, 245, 8);" >
+          <h3 class="heading">bon 7/10</h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+           <div class="swim-lane" style="background-color: rgb(151, 248, 5);" >
+          <h3 class="heading">très bon 8/10</h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+          <div class="swim-lane" style="background-color: rgba(5, 224, 114, 0.891);" >
+          <h3 class="heading">excellent 9/10</h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+        <div class="swim-lane" style="background-color: rgb(55, 163, 8);" >
+          <h3 class="heading">tu es trop fort papa 10/10</h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+
       </div>
     </div>
   </body>

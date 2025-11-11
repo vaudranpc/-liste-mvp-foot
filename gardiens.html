@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MVP FOOT</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="header.js" defer></script>
+    <script src="drag.js" defer></script>
+    <script src="todo.js" defer></script>
+  </head>
+  <body>
+    <div id="header-container"></div>
+    <div class="board">
+      <form id="todo-form">
+        <!--<input type="text" placeholder="New TODO..." id="todo-input" /> -->
+       <textarea rows="5" cols="60" placeholder="Écris ton message ici..." id="todo-input" ></textarea>
+       
+        <button type="submit">Ajouter le Joueur </button>
+      </form>
+
+      <div class="lanes">
+        <div class="swim-lane" id="todo-lane">
+          <h3 class="heading">Liste de joueurs</h3>
+<p class="task" draggable="true">
+    <img src="./gardiens/Yahia-Fofana1.jpg" alt="" height="150px" width="150px">
+</p>
+         <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+        </div>
+
+         <div class="swim-lane" style="background-color: rgb(178, 179, 182);">
+          <h3 class="heading">pas joué</h3>
+
+             <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+        </div>
+
+        <div class="swim-lane" style="background-color: rgb(248, 5, 5);">
+          <h3 class="heading">Mauvais 5 à 6.5/10 </h3>
+
+             <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+        </div>
+
+    
+
+        <div class="swim-lane" style="background-color: rgb(219, 102, 6);">
+          <h3 class="heading">moyen de 6.5 à 7/10</h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+         <div class="swim-lane" style="background-color:rgb(206, 246, 5);" >
+          <h3 class="heading">bon 7/10</h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+           <div class="swim-lane" style="background-color: rgb(151, 248, 5);" >
+          <h3 class="heading">très bon </h3>
+
+           <!-- <p class="task" draggable="true">Get groceries</p>
+          <p class="task" draggable="true">Feed the dogs</p>
+          <p class="task" draggable="true">Mow the lawn</p> -->
+            
+          </p>
+        </div>
+
+
+      </div>
+    </div>
+  </body>
+</html>
